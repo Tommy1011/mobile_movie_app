@@ -1,50 +1,66 @@
-# Welcome to your Expo app 👋
+# Mobile Movie App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern, feature-rich movie discovery application built with React Native and Expo. Experience a premium user interface designed for movie enthusiasts.
 
-## Get started
+## 🚀 Features
 
-1. Install dependencies
+### 🤖 AI-Powered Discovery
+*   **Smart Chat Assistant:** Chat with our AI to get personalized movie recommendations based on your mood, preferences, or specific queries.
+*   **Natural Language Processing:** Ask questions like "What are some good 80s sci-fi movies?" or "Find me a movie like Inception".
 
-   ```bash
-   npm install
-   ```
+### 💘 Movie Matcher
+*   **Tinder-style Interface:** Swipe right to like and left to pass on trending movies.
+*   **Match Collection:** Automatically save your "liked" movies to build your personal watchlist.
 
-2. Start the app
+### 🧩 Addon System
+Extend the app's functionality with a powerful plugin system:
+*   **Trakt.tv Integration:** Sync your watch history and get personalized recommendations.
+*   **Letterboxd Integration:** Import your watchlist and ratings.
+*   **Enhanced Metadata:** View ratings from IMDb, Rotten Tomatoes, and Metacritic.
+*   **Theme Packs:** Customize the look with premium themes like "Midnight Blue", "Neon Nights", and "Forest Dark".
+*   **Social Sharing:** Share your favorite movies and lists with friends.
 
-   ```bash
-   npx expo start
-   ```
+### 🏆 Gamification & Profile
+*   **User Stats:** Track your watching habits and statistics.
+*   **Badges:** Earn badges for your movie-watching achievements.
+*   **Trivia:** Test your knowledge with movie trivia challenges.
 
-In the output, you'll find options to open the app in a
+### 📱 Core Functionality
+*   **Trending & Now Playing:** Stay up to date with the latest hits.
+*   **Detailed Movie Info:** Access cast, crew, trailers, and watch providers.
+*   **Watchlist:** Save movies you want to watch later.
+*   **Search:** Powerful search functionality to find any movie.
+*   **Offline Mode:** Access your saved data even without an internet connection.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🛠 Tech Stack
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+*   **Framework:** React Native (Expo)
+*   **Language:** TypeScript
+*   **Styling:** NativeWind (Tailwind CSS)
+*   **Navigation:** Expo Router
+*   **Icons:** Lucide React Native
 
-## Get a fresh project
+## 🏁 Get Started
 
-When you're ready, run:
+1.  **Install dependencies**
 
-```bash
-npm run reset-project
-```
+    ```bash
+    npm install
+    ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2.  **Start the app**
 
-## Learn more
+    ```bash
+    npx expo start
+    ```
 
-To learn more about developing your project with Expo, look at the following resources:
+In the output, you'll find options to open the app in a:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+*   [Development build](https://docs.expo.dev/develop/development-builds/introduction/)
+*   [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
+*   [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
+*   [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-## Join the community
+## 🤝 Contributing
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Contributions are welcome! Feel free to submit a Pull Request.
